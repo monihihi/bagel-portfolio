@@ -1,4 +1,3 @@
-# bagel-portfolio
 # manasa / bagel.os
 
 A portfolio site where the links live on a 3D bagel. The bagel tilts with the cursor, spins when dragged, and every file icon opens its own blog post or photo.
